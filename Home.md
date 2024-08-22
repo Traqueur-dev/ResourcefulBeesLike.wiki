@@ -1,6 +1,6 @@
 # Welcome to the ResourcefulBeesLike Wiki
 
-Welcome to the official documentation for **ResourcefulBeesLike **! This wiki is your primary source of information for configuring and using the **ResourcefulBeesLike ** plugin on your Spigot or any fork server, as well as for leveraging the power of our API in your own projects.
+Welcome to the official documentation for **ResourcefulBeesLike**! This wiki is your primary source of information for configuring and using the **ResourcefulBeesLike** plugin on your Spigot or any fork server, as well as for leveraging the power of our API in your own projects.
 
 ## Table of Contents
 

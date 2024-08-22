@@ -35,7 +35,7 @@ After installation, you can configure the plugin by editing the multiples files 
 - **upgrades.yml**: Create or configure upgrades of beehives
 - **tools.yml**: Manage attributes of tools (bee jar & bee box)
 
-For a detailed breakdown of all configuration options, visit the [Plugin Configuration](link-to-full-configuration-page) page.
+For a detailed breakdown of all configuration options, visit the [Plugin Configuration](https://github.com/Traqueur-dev/ResourcefulBeesLike/wiki/Plugin-Configuration) page.
 
 ### Commands & Permissions
 
